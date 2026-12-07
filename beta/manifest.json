@@ -1,7 +1,7 @@
 {
-  "version": "v0.4.4-beta.1",
+  "version": "v0.4.4-beta.2",
   "channel": "beta",
-  "url": "https://github.com/MirandaSpa/transbank-go-releases/releases/download/v0.4.4-beta.1/transbank_go-v0.4.4-beta.1.exe",
-  "sha256": "a3d117afcd9a186b6681be0dcf1925d2258d1313217ebc5061150a5af49a6626",
-  "signature": "ZxglKgnktz1+3XC5EL0JwZg4tS9xjDbjkmmsgHuTNmga74mEToN4C4npcZsO52VdqjZtNHW8VoM0a8/dgQ9yAw=="
+  "url": "https://github.com/MirandaSpa/transbank-go-releases/releases/download/v0.4.4-beta.2/transbank_go-v0.4.4-beta.2.exe",
+  "sha256": "70d19d55db29dfc47d21841efb0d295405c3ae4e383920d7bc5565427b257d78",
+  "signature": "GVwpJbBR6Q8zen74Yl6k0oLNMBGgPWL1gkXBdHPw85xHRD9spEfWq3eSTvWv158hcr8Bm0gVk2pO3UEHCuujDw=="
 }
